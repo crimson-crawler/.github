@@ -17,6 +17,13 @@ Join the Crimson Crawler Discord to ask questions, share feedback, discuss integ
 
 [Join the Crimson Crawler Discord](https://discord.com/invite/kGJpZJvj47)
 
+## Follow Def-Logix
+
+Follow Def-Logix for Crimson Crawler updates, product demonstrations, technical content, and company news.
+
+- [Def-Logix on YouTube](https://www.youtube.com/@deflogixinc)
+- [Def-Logix on LinkedIn](https://www.linkedin.com/company/def-logix-inc-/)
+
 ## Support
 
 For Crimson Crawler support, contact [support@crimsoncrawler.com](mailto:support@crimsoncrawler.com).
