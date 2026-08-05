@@ -23,6 +23,7 @@ Follow Def-Logix for Crimson Crawler updates, product demonstrations, technical 
 
 - [Def-Logix on YouTube](https://www.youtube.com/@deflogixinc)
 - [Def-Logix on LinkedIn](https://www.linkedin.com/company/def-logix-inc-/)
+- [Def-Logix on X](https://x.com/DefLogix)
 
 ## Support
 
